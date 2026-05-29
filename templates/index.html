@@ -1,0 +1,54 @@
+<!-- wp:template-part {"slug":"header","tagName":"header","theme":"govoid"} /-->
+
+<!-- wp:group {"tagName":"main","className":"govoid-feed","layout":{"type":"constrained"}} -->
+<main class="wp-block-group govoid-feed">
+
+	<!-- wp:query {"queryId":1,"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":true},"className":"govoid-query"} -->
+	<div class="wp-block-query govoid-query">
+
+		<!-- wp:post-template {"className":"govoid-post-list","layout":{"type":"default"}} -->
+
+			<!-- wp:group {"className":"govoid-post-item","layout":{"type":"constrained"}} -->
+			<div class="wp-block-group govoid-post-item">
+
+				<!-- wp:group {"className":"govoid-post-meta","layout":{"type":"flex","flexWrap":"wrap","alignItems":"center"}} -->
+				<div class="wp-block-group govoid-post-meta">
+					<!-- wp:post-terms {"term":"category","className":"govoid-category-label","style":{"typography":{"fontFamily":"var:preset|font-family|mono","fontSize":"var:preset|font-size|xs"},"color":{"text":"var:preset|color|accent"}}} /-->
+					<!-- wp:post-date {"format":"j M Y","className":"govoid-date","style":{"typography":{"fontFamily":"var:preset|font-family|mono","fontSize":"var:preset|font-size|xs"},"color":{"text":"var:preset|color|muted"}}} /-->
+				</div>
+				<!-- /wp:group -->
+
+				<!-- wp:post-title {"level":2,"isLink":true,"className":"govoid-post-title","style":{"typography":{"fontFamily":"var:preset|font-family|mono","fontWeight":"500","letterSpacing":"-0.02em"}}} /-->
+
+				<!-- wp:post-excerpt {"moreText":"","excerptLength":35,"className":"govoid-excerpt"} /-->
+
+				<!-- wp:read-more {"content":"Leer más →","className":"govoid-read-more","style":{"typography":{"fontFamily":"var:preset|font-family|mono","fontSize":"var:preset|font-size|sm"},"color":{"text":"var:preset|color|accent"}}} /-->
+
+			</div>
+			<!-- /wp:group -->
+
+		<!-- /wp:post-template -->
+
+		<!-- wp:query-no-results -->
+		<!-- wp:group {"layout":{"type":"constrained"}} -->
+		<div class="wp-block-group">
+			<!-- wp:paragraph {"style":{"typography":{"fontFamily":"var:preset|font-family|mono"}}} -->
+			<p style="font-family:var(--wp--preset--font-family--mono)">// no hay entradas disponibles</p>
+			<!-- /wp:paragraph -->
+		</div>
+		<!-- /wp:group -->
+		<!-- /wp:query-no-results -->
+
+		<!-- wp:query-pagination {"className":"govoid-pagination","layout":{"type":"flex","justifyContent":"center","flexWrap":"wrap"}} -->
+		<!-- wp:query-pagination-previous /-->
+		<!-- wp:query-pagination-numbers /-->
+		<!-- wp:query-pagination-next /-->
+		<!-- /wp:query-pagination -->
+
+	</div>
+	<!-- /wp:query -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer","theme":"govoid"} /-->

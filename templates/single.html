@@ -1,0 +1,81 @@
+<!-- wp:template-part {"slug":"header","tagName":"header","theme":"govoid"} /-->
+
+<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
+<main class="wp-block-group">
+
+	<!-- wp:group {"className":"govoid-article-header","layout":{"type":"constrained"}} -->
+	<div class="wp-block-group govoid-article-header">
+
+		<!-- wp:group {"className":"govoid-meta-category","layout":{"type":"flex","flexWrap":"wrap","alignItems":"center"}} -->
+		<div class="wp-block-group govoid-meta-category">
+			<!-- wp:post-terms {"term":"category","className":"govoid-category-label","style":{"typography":{"fontFamily":"var:preset|font-family|mono","fontSize":"var:preset|font-size|xs"},"color":{"text":"var:preset|color|accent"}}} /-->
+		</div>
+		<!-- /wp:group -->
+
+		<!-- wp:post-title {"level":1,"className":"govoid-article-title","style":{"typography":{"fontFamily":"var:preset|font-family|mono","fontWeight":"500","letterSpacing":"-0.03em","lineHeight":"1.15"}}} /-->
+
+		<!-- wp:group {"className":"govoid-meta-details","layout":{"type":"flex","flexWrap":"wrap","alignItems":"center"}} -->
+		<div class="wp-block-group govoid-meta-details">
+			<!-- wp:post-author {"showAvatar":false,"isLink":true,"className":"govoid-author-inline","style":{"typography":{"fontFamily":"var:preset|font-family|mono","fontSize":"var:preset|font-size|xs"},"color":{"text":"var:preset|color|muted"}}} /-->
+			<!-- wp:post-date {"format":"j \d\e F \d\e Y","className":"govoid-date","style":{"typography":{"fontFamily":"var:preset|font-family|mono","fontSize":"var:preset|font-size|xs"},"color":{"text":"var:preset|color|muted"}}} /-->
+			<!-- wp:html -->
+			<span class="govoid-reading-time govoid-reading-time-auto" style="font-family:var(--wp--preset--font-family--mono);font-size:var(--wp--preset--font-size--xs);color:var(--wp--preset--color--muted)">Tiempo de lectura: ~5 min</span>
+			<!-- /wp:html -->
+		</div>
+		<!-- /wp:group -->
+
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:post-featured-image {"className":"govoid-featured-image","style":{"spacing":{"margin":{"bottom":"var:preset|spacing|5"}}}} /-->
+
+	<!-- wp:post-content {"className":"entry-content","layout":{"type":"constrained"}} /-->
+
+	<!-- wp:group {"className":"govoid-post-tags","style":{"spacing":{"margin":{"top":"var:preset|spacing|5","bottom":"var:preset|spacing|3"}}},"layout":{"type":"flex","flexWrap":"wrap","alignItems":"center"}} -->
+	<div class="wp-block-group govoid-post-tags">
+		<!-- wp:post-terms {"term":"post_tag","separator":" · ","className":"govoid-tags","style":{"typography":{"fontFamily":"var:preset|font-family|mono","fontSize":"var:preset|font-size|xs"},"color":{"text":"var:preset|color|muted"}}} /-->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:group {"className":"govoid-post-nav","layout":{"type":"flex","justifyContent":"space-between"}} -->
+	<div class="wp-block-group govoid-post-nav">
+		<!-- wp:post-navigation-link {"type":"previous","label":"← anterior","className":"govoid-nav-prev","style":{"typography":{"fontFamily":"var:preset|font-family|mono","fontSize":"var:preset|font-size|sm"}}} /-->
+		<!-- wp:post-navigation-link {"type":"next","label":"siguiente →","className":"govoid-nav-next","style":{"typography":{"fontFamily":"var:preset|font-family|mono","fontSize":"var:preset|font-size|sm"}}} /-->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:comments {"className":"govoid-comments"} -->
+	<div class="wp-block-comments govoid-comments">
+		<!-- wp:comments-title {"level":3,"style":{"typography":{"fontFamily":"var:preset|font-family|mono"}}} /-->
+		<!-- wp:comment-template -->
+			<!-- wp:columns -->
+			<div class="wp-block-columns">
+				<!-- wp:column {"width":"40px"} -->
+				<div class="wp-block-column" style="flex-basis:40px">
+					<!-- wp:avatar {"size":36} /-->
+				</div>
+				<!-- /wp:column -->
+				<!-- wp:column -->
+				<div class="wp-block-column">
+					<!-- wp:comment-author-name /-->
+					<!-- wp:comment-date /-->
+					<!-- wp:comment-content /-->
+					<!-- wp:comment-reply-link /-->
+				</div>
+				<!-- /wp:column -->
+			</div>
+			<!-- /wp:columns -->
+		<!-- /wp:comment-template -->
+		<!-- wp:comments-pagination -->
+			<!-- wp:comments-pagination-previous /-->
+			<!-- wp:comments-pagination-numbers /-->
+			<!-- wp:comments-pagination-next /-->
+		<!-- /wp:comments-pagination -->
+		<!-- wp:post-comments-form /-->
+	</div>
+	<!-- /wp:comments -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer","theme":"govoid"} /-->
